@@ -16,6 +16,12 @@ worth deploying before we let people deploy it.
 
 Built by Nerf Herder Enterprises.
 
+## What to expect — the five-year notice
+
+This is planned for a **five-year phase one**. Enjoy the ride and the fruits
+of Dora's labors — but don't ask when the next update will come: it will
+come when I push it.
+
 
 ---
 
