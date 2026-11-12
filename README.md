@@ -9,6 +9,9 @@ This is the deployable. It is not ready yet. We are making sure it is
 worth deploying before we let people deploy it.
 
 - **Status:** under active development. Nothing here is stable.
+- **No personality yet:** I haven't implemented an actual personality in
+  Edith yet — this ships the frame (the architecture, the continuity hook,
+  the make-it-yours instructions); the person-layer is the next build.
 - **License:** Apache License 2.0 — see [LICENSE](LICENSE) and the
   pre-release terms in [NOTICE](NOTICE).
 - **Not final:** the API, the architecture, and the name may all change
