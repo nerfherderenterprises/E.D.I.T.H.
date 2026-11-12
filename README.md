@@ -50,9 +50,9 @@ your own lineage under it.
 ### Quick start (no npm required)
 
 ```
-git clone <this repo>
+git clone https://github.com/nerfherderenterprises/E.D.I.T.H..git
 # edit the constants above (see Make It Yours)
-/home/yourname/eval/... no — YOUR copy: bash tools/gen-boot-state.sh   # once, to create the file
+bash tools/gen-boot-state.sh          # once, from your copy — creates the file
 # add to opencode.json:  "instructions": [".opencode/boot-state.md"]
 # optional: add to opencode.json:  "plugins": [{"package": "/path/to/this/repo"}]
 ( crontab -l | grep -v gen-boot-state; echo "*/10 * * * * /path/to/this/repo/tools/gen-boot-state.sh" ) | crontab -
