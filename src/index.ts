@@ -12,6 +12,7 @@ import { readFileSync, statSync } from "node:fs"
  * the reading of that layer at birth.
  */
 
+// Make It Yours — replace these three paths with your own (see README).
 const HUB = "/path/to/your/journal-hub.md"
 const HANDOFFS = [
   "/path/to/your/HANDOFF.md",

@@ -5,6 +5,10 @@
 > **PRE-RELEASE — experimental, not the final version.**
 > Try it, build on it, break it — just don't trust it with anything that matters yet.
 
+> **WIP snapshot — please be patient.** The multi-harness integration currently
+> runs two different methods at the same time — normally everyone chooses one
+> or the other. We're running both until the integration settles.
+
 This is the deployable. It is not ready yet. We are making sure it is
 worth deploying before we let people deploy it.
 
@@ -30,8 +34,9 @@ come when I push it.
 
 ## Make It Yours — replacing our info with yours
 
-This package ships with *our* names, paths, and rulings because it was
-built for one house first. To make it yours, replace the constants below.
+This package ships with *our* names and rulings, and placeholder paths
+where yours go — it was built for one house first. To make it yours,
+replace the constants below.
 Everything ours lives in one of these places:
 
 **1. `tools/gen-boot-state.sh`** (the boot-continuity generator)

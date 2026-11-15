@@ -1,6 +1,7 @@
 #!/bin/bash
 # E.D.I.T.H. boot-state generator (M1a native path) — regenerates the instruction file
 # that gives every new session its bus state. Cron'd every 10 minutes.
+# Make It Yours — replace the four paths below with your own (see README).
 OUT="/path/to/your/.opencode/boot-state.md"
 HUB="/path/to/your/journal-hub.md"
 {
