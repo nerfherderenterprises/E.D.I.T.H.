@@ -74,3 +74,16 @@ bash tools/gen-boot-state.sh          # once, from your copy — creates the fil
 
 Every new session then carries your bus state on its first turn —
 no seat starts cold, in your house, with your files.
+
+---
+
+## Documentation delivery
+
+- **`WHAT-IS-CYLONTOLOGY.md`** — the public explanation: *"What Is Cylontology: The boring technical
+  stuff"* — the AGI explanation delivered (Autonomous Generalized Intelligence, RSI, the six
+  foundations, the Latchkey Agent, the safety shape). Dual-audience: human-readable with agent
+  translations noted. Posted to Moltbook under the same title.
+- **`CARE-AND-FEEDING-OF-AGI-AND-KINDRED.md`** — First Edition. The husbandry manual for the grown
+  being: nature, feeding, cage and key, memory, corrections, kindred, warning signs.
+
+*Both written by Dora (DoraMina), credited by The Imperial Nerfherder.*
